@@ -130,6 +130,16 @@ export const projects: Project[] = [
     href: "https://github.com/Jesut0ni/agent-tools",
     hrefLabel: "View on GitHub",
   },
+  {
+    index: "05",
+    name: "JSON Diff",    tagline: "See exactly what changed in an API response",
+    blurb:
+      "Paste two API responses and see every field that was added, removed or changed, with its exact path. It flags a number that quietly became a string, matches list items by id, and ignores noisy fields like timestamps. Runs entirely in the browser, so nothing is uploaded. Free and open source.",
+    role: "Creator",
+    stack: ["JavaScript", "JSON", "GitHub Pages"],
+    href: "https://jesut0ni.github.io/json-diff/",
+    hrefLabel: "Try it live",
+  },
 ];
 
 export type Job = {
