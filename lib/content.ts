@@ -177,6 +177,11 @@ export type Article = {
 export const articles: Article[] = [
   {
     outlet: "Medium",
+    title: "A text diff will not tell you what changed in your API. I built JSON Diff to fix it.",
+    href: "https://medium.com/@jesutoniomiye/a-text-diff-will-not-tell-you-what-changed-in-your-api-i-built-json-diff-to-fix-it-c328ab3a6d5e",
+  },
+  {
+    outlet: "Medium",
     title: "AI agents have a permissions problem. I built AgentGate to fix it.",
     href: "https://medium.com/@jesutoniomiye/ai-agents-have-a-permissions-problem-i-built-agentgate-to-fix-it-45752f3734ed",
   },
