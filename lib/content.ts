@@ -140,6 +140,16 @@ export const projects: Project[] = [
     href: "https://jesut0ni.github.io/json-diff/",
     hrefLabel: "Try it live",
   },
+  {
+    index: "06",
+    name: "API Response Explainer",    tagline: "Find out why an API call failed",
+    blurb:
+      "Paste an API response and get plain English back: what happened, why it may have failed, and a checklist of what to check next. It catches failures hidden behind a 200 OK, reads Paystack, Flutterwave, Mono and Stripe errors, and converts amounts in kobo. Free, open source, and nothing leaves the browser.",
+    role: "Creator",
+    stack: ["JavaScript", "HTTP", "GitHub Pages"],
+    href: "https://jesut0ni.github.io/api-response-explainer/",
+    hrefLabel: "Try it live",
+  },
 ];
 
 export type Job = {
@@ -185,6 +195,11 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  {
+    outlet: "Medium",
+    title: "A 200 OK can still mean your request failed. I built an API Response Explainer to read the rest.",
+    href: "https://medium.com/@jesutoniomiye/a-200-ok-can-still-mean-your-request-failed-i-built-an-api-response-explainer-to-read-the-rest-999b4429a82c",
+  },
   {
     outlet: "Medium",
     title: "A text diff will not tell you what changed in your API. I built JSON Diff to fix it.",
