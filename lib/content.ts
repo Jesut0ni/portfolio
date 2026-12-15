@@ -142,12 +142,24 @@ export const projects: Project[] = [
   },
   {
     index: "06",
-    name: "API Response Explainer",    tagline: "Find out why an API call failed",
+    name: "API Response Explainer",
+    tagline: "Find out why an API call failed",
     blurb:
       "Paste an API response and get plain English back: what happened, why it may have failed, and a checklist of what to check next. It catches failures hidden behind a 200 OK, reads Paystack, Flutterwave, Mono and Stripe errors, and converts amounts in kobo. Free, open source, and nothing leaves the browser.",
     role: "Creator",
     stack: ["JavaScript", "HTTP", "GitHub Pages"],
     href: "https://jesut0ni.github.io/api-response-explainer/",
+    hrefLabel: "Try it live",
+  },
+  {
+    index: "07",
+    name: "Webhook Inspector",
+    tagline: "See exactly what a webhook sends",
+    blurb:
+      "Get a URL, point Paystack, Flutterwave, Mono or any service at it, and see every webhook that arrives, summarised in plain words like \"Paystack · Payment succeeded · ₦45,500\". Checks signatures in the browser, answers URL checks from Slack, Meta and Microsoft automatically, and deletes everything after 24 hours.",
+    role: "Creator",
+    stack: ["JavaScript", "Vercel Edge Functions", "Upstash Redis"],
+    href: "https://webhookinspect.vercel.app/",
     hrefLabel: "Try it live",
   },
 ];
@@ -195,6 +207,11 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  {
+    outlet: "Medium",
+    title: "You cannot fix a webhook you cannot see. I built Webhook Inspector to show you.",
+    href: "https://medium.com/@jesutoniomiye/you-cannot-fix-a-webhook-you-cannot-see-i-built-webhook-inspector-to-show-you-cb11471a6286",
+  },
   {
     outlet: "Medium",
     title: "A 200 OK can still mean your request failed. I built an API Response Explainer to read the rest.",
