@@ -5,7 +5,7 @@
 export type Item = { title: string; text: string };
 export type ArtName = "banks" | "calendar" | "claims" | "phone" | "records" | "shield" | "blocks";
 
-export type Company = {
+type Company = {
   slug: string;
   name: string;
   badge?: string;
@@ -20,7 +20,7 @@ export type Company = {
   story?: { title: string; role: string; result: string; sections: Item[] };
 };
 
-export type Project = {
+type Project = {
   name: string;
   tagline: string;
   text: string;
