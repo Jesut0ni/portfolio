@@ -4,7 +4,7 @@ My personal site. It's where I send recruiters, collaborators, and anyone who wa
 
 Live at https://jesutoniomiye.vercel.app
 
-Built with Next.js and Tailwind. No UI libraries, no template, just a handful of components and one content file.
+Built with Next.js and plain CSS. No UI libraries, no template, just a handful of components and one content file.
 
 ## Run it locally
 
@@ -19,13 +19,15 @@ Then open http://localhost:3000.
 
 ## Editing the content
 
-Everything you'd actually want to change (the intro, projects, experience, skills, articles, links) lives in one place:
+Everything you'd actually want to change (the intro, companies, projects, skills, articles, about page, links) lives in one place:
 
 ```
 lib/content.ts
 ```
 
-Edit that file and the whole site updates. You don't need to touch the components for normal edits.
+Edit that file and the whole site updates. You don't need to touch the components for normal edits. In the text, `==words==` are highlighted and `[words](/link)` become a link.
+
+To update the CV, replace the PDF in `public/` and keep the same file name.
 
 The accent colour is a single line if you ever want to change it: `--accent` in `app/globals.css`.
 
@@ -42,10 +44,12 @@ npm run build
 ## Layout
 
 ```
-app/             layout, page, global styles, fonts
-components/       the page sections (hero, work, skills, about, experience, contact)
+app/              layout, global styles, and the pages:
+                  home, /about, /experience, /work/<company>
+components/       header, footer, pictures, and the interactive pieces
 lib/content.ts    all the copy and data
-public/           images
+public/           photos, screenshots, and the CV
+assets/           fonts for the share picture
 ```
 
 That's the whole thing.
