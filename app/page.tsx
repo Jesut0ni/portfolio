@@ -54,6 +54,9 @@ export default function Home() {
             <a className="btn" href="#contact">
               Let’s work together <ArrowIcon />
             </a>
+            <a className="more" href={profile.cv} target="_blank" rel="noopener">
+              View my CV
+            </a>
             <a className="more" href="#work">
               See my work
             </a>

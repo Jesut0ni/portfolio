@@ -20,8 +20,8 @@ export default function About() {
           ))}
         </div>
         <div className="act">
-          <a className="btn" href={profile.cv} download>
-            Download my CV
+          <a className="btn" href={profile.cv} target="_blank" rel="noopener">
+            View my CV
           </a>
           <Link className="more" href="/experience">
             What I did in each role <ArrowIcon />
