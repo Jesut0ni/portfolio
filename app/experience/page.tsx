@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Boxes } from "@/components/Boxes";
 import { ArrowIcon } from "@/components/Icons";
+import { SmartLink } from "@/components/SmartLink";
 import { companies, otherRoles } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Experience" };
@@ -37,9 +38,9 @@ export default function Experience() {
                 Read the {c.name} story <ArrowIcon />
               </Link>
             ) : (
-              <a className="more" href={c.site.href}>
+              <SmartLink className="more" href={c.site.href}>
                 See {c.name} on {c.site.label} <ArrowIcon />
-              </a>
+              </SmartLink>
             )}
           </div>
         </section>

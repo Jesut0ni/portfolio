@@ -1,4 +1,5 @@
 import { profile } from "@/lib/content";
+import { SmartLink } from "./SmartLink";
 
 export function Footer() {
   const { links } = profile;
@@ -13,10 +14,10 @@ export function Footer() {
               Email me
             </a>
             <div className="ico">
-              <a href={links.linkedin}>LinkedIn</a>
-              <a href={links.github}>GitHub</a>
-              <a href={links.x}>X</a>
-              <a href={links.instagram}>Instagram</a>
+              <SmartLink href={links.linkedin}>LinkedIn</SmartLink>
+              <SmartLink href={links.github}>GitHub</SmartLink>
+              <SmartLink href={links.x}>X</SmartLink>
+              <SmartLink href={links.instagram}>Instagram</SmartLink>
             </div>
           </div>
         </div>

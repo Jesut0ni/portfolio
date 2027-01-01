@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { SmartLink } from "./SmartLink";
 
 /** Renders ==highlights== and [links](/to) inside text from lib/content.ts. */
 export function Rich({
@@ -22,9 +22,9 @@ export function Rich({
     const link = part.match(/^\[(.+)\]\((.+)\)$/);
     if (link)
       return (
-        <Link key={i} href={link[2]}>
+        <SmartLink key={i} href={link[2]}>
           <u>{link[1]}</u>
-        </Link>
+        </SmartLink>
       );
     return part;
   });

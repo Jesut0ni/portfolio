@@ -42,7 +42,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/jesutoni-omiye/",
     github: "https://github.com/Jesut0ni",
     x: "https://twitter.com/Jesut0ni",
-    instagram: "https://www.instagram.com/jesutoni",
+    instagram: "https://www.instagram.com/jesut0ni",
   },
 };
 

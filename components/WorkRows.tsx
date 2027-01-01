@@ -1,10 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useRef, useState } from "react";
 import { companies } from "@/lib/content";
 import { Art } from "./Art";
 import { ArrowIcon, OutIcon } from "./Icons";
+import { SmartLink } from "./SmartLink";
 
 /** Hovering or focusing a row shows its picture. Clicking the picture opens that row. */
 export function WorkRows() {
@@ -28,7 +28,7 @@ export function WorkRows() {
           >
             <Art name={c.art} decorative />
             <b>
-              <Link
+              <SmartLink
                 className="go2"
                 href={c.story ? `/work/${c.slug}` : c.site.href}
                 ref={(el) => {
@@ -41,16 +41,16 @@ export function WorkRows() {
                     {"\u00a0 "}({c.badge})
                   </small>
                 )}
-              </Link>
+              </SmartLink>
               {c.story && (
-                <a
+                <SmartLink
                   className="site"
                   href={c.site.href}
                   aria-label={`${c.name}, ${c.site.label}`}
                   title={c.site.label}
                 >
                   <OutIcon />
-                </a>
+                </SmartLink>
               )}
             </b>
             <span className="ro">

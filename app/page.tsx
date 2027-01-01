@@ -13,6 +13,7 @@ import {
 } from "@/components/Icons";
 import { PhotoStack } from "@/components/PhotoStack";
 import { Rich } from "@/components/Rich";
+import { SmartLink } from "@/components/SmartLink";
 import { WorkRows } from "@/components/WorkRows";
 import { intro, milestones, profile, projects, skills, writing } from "@/lib/content";
 
@@ -62,21 +63,21 @@ export default function Home() {
               <EmailIcon />
               Email
             </a>
-            <a href={links.linkedin}>
+            <SmartLink href={links.linkedin}>
               <LinkedInIcon />
               LinkedIn
-            </a>
-            <a href={links.github}>
+            </SmartLink>
+            <SmartLink href={links.github}>
               <GitHubIcon />
               GitHub
-            </a>
-            <a href={links.x} aria-label="X">
+            </SmartLink>
+            <SmartLink href={links.x} aria-label="X">
               <XIcon />
-            </a>
-            <a href={links.instagram}>
+            </SmartLink>
+            <SmartLink href={links.instagram}>
               <InstagramIcon />
               Instagram
-            </a>
+            </SmartLink>
           </div>
         </div>
       </div>
@@ -98,9 +99,9 @@ export default function Home() {
             <div>
               <h3>{featured.name}</h3>
               <p>{featured.text}</p>
-              <a className="btn" href={featured.href}>
+              <SmartLink className="btn" href={featured.href}>
                 Visit {featured.name}
-              </a>
+              </SmartLink>
             </div>
             <div className="cover" style={{ background: featured.color }}>
               {featured.image && (
@@ -114,7 +115,7 @@ export default function Home() {
           </div>
           <div className="cards">
             {otherProjects.map((project) => (
-              <a key={project.name} href={project.href}>
+              <SmartLink key={project.name} href={project.href}>
                 {project.image && (
                   <div className="cover" style={{ background: project.color }}>
                     <Image
@@ -134,7 +135,7 @@ export default function Home() {
                   <p className="tag">{project.tagline}</p>
                   <p>{project.text}</p>
                 </div>
-              </a>
+              </SmartLink>
             ))}
           </div>
         </div>
@@ -194,7 +195,7 @@ export default function Home() {
       <section className="sec section-tight" id="writing">
         <div className="w">
           <h2>Writing and press</h2>
-          <a className="latest" href={latest.href}>
+          <SmartLink className="latest" href={latest.href}>
             <div className="yr" aria-hidden="true">
               {latest.year}
             </div>
@@ -202,14 +203,14 @@ export default function Home() {
               <h3>{latest.title}</h3>
               <span>My latest, on {latest.source}</span>
             </div>
-          </a>
+          </SmartLink>
           <ul className="wr">
             {articles.map((a) => (
               <li key={a.href}>
-                <a href={a.href}>
+                <SmartLink href={a.href}>
                   <b>{a.title}</b>
                   <span>{a.source}</span>
-                </a>
+                </SmartLink>
               </li>
             ))}
           </ul>
